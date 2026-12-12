@@ -106,7 +106,7 @@ def scrap_libro_details(enlace):
 
 def scrap_busqueda(input): 
     string_busqueda = input.strip().replace(" ", "+").lower()
-    enlace = f"https://novelarrow.com/api-web/novels?limit=5&page=1&status=all&sort=SEARCH_KEYWORD&genre=ALL&keyword={string_busqueda}"
+    enlace = f"https://novelarrow.com/api-web/novels?limit=20&page=1&status=all&sort=SEARCH_KEYWORD&genre=ALL&keyword={string_busqueda}"
 
     scraper = cloudscraper.create_scraper()
     response = scraper.get(enlace)

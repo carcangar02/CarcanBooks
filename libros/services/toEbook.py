@@ -43,7 +43,7 @@ def crear_ebook(titulo, capitulos_html, portada_url=None):
     book.add_item(epub.EpubNcx())
     book.add_item(epub.EpubNav())
 
-    book.spine = ['nav'] + epub_capitulos
+    book.spine = ['cover', 'nav'] + epub_capitulos
 
     buffer = BytesIO()
     epub.write_epub(buffer, book)
